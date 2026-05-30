@@ -1,0 +1,78 @@
+.result {
+  border-radius: 16px;
+  padding: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.result--win  { background: rgba(93, 202, 165, 0.12);  border-color: rgba(93, 202, 165, 0.3);  }
+.result--lose { background: rgba(255, 99, 99, 0.12);   border-color: rgba(255, 99, 99, 0.3);   }
+.result--draw { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 255, 255, 0.15);}
+
+.result__label {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+}
+
+.result__label--win  { color: #5DCAA5; animation: bounce 0.5s ease; }
+.result__label--lose { color: #FF6363; animation: shake  0.4s ease; }
+.result__label--draw { color: #fff; }
+
+.result__vs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.result__side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.result__emoji {
+  font-size: 2.8rem;
+  line-height: 1;
+}
+
+.result__name {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.result__choice {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.result__divider {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.3);
+  letter-spacing: 2px;
+}
+
+.result__reset {
+  background: rgba(55, 138, 221, 0.2);
+  border: 1.5px solid #378ADD;
+  border-radius: 10px;
+  padding: 10px 28px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: 'DM Sans', sans-serif;
+  color: #B5D4F4;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.result__reset:hover {
+  background: rgba(55, 138, 221, 0.35);
+  transform: translateY(-2px);
+}
